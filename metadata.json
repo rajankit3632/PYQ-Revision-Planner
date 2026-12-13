@@ -1,0 +1,6 @@
+{
+  "name": "PYQ Revision Planner",
+  "description": "Analyze past year question papers against your syllabus to find top repeated topics and generate a personalized day-by-day exam revision plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
